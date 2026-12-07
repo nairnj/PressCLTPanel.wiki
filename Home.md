@@ -44,10 +44,10 @@ These parameters control the type of calculation being done
 
 **Output Options**
 
-Use 0 for either option to suppress that output or:
+The follow parameters control the output options:
 
-- `layerOut` - 1 to output area in contact as function of deformation, 2 to get just pressure plot, or 3 to get both. To get area in contact as function of pressure, cross plot any area curve as a function of the corresponding pressure curve (note: this cross plot can be done in PublishPlot for Mac using the "Data" tab of the plot inspector. Choose the area plot and select option "vs" with the pressure plot. PublishPlotJ does not yet have this cross-plotting option).
-- `panelOut` - 1 to output area in contact as a function pressure, 1 to get pressure as a function of deformation, 3 to get both or 0 to suppress panel output
+- `layerOut` - 1 to output area in contact as function of deformation, 2 to get just pressure plot, 3 to get both, or 0 to suppress layer output. To get area in contact as function of pressure, cross plot any area curve as a function of the corresponding pressure curve (note: this cross plot can be done in PublishPlot for Mac using the "Data" tab of the plot inspector. Choose the area plot and select option "vs" with the pressure plot. PublishPlotJ does not yet have this cross-plotting option).
+- `panelOut` - 1 to output area in contact as a function pressure, 1 to get pressure as a function of deformation, 3 to get both, or 0 to suppress panel output
 - `pToPlot` - max pressure to plot only used for `panelOut > 0` (in MPa)
 - `npts` - number of points in plot only used for `panelOut > 0`
 
