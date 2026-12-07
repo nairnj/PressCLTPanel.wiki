@@ -1,3 +1,53 @@
 # Modeling Pressure and Contact Area When Pressing Cross-Laminated Timber Layers
 
-The python code is this project is set up to reproduce plots in Figure 2 to 9 in the paper:
+The python code is this project is set up to reproduce plots in Figures 2 to 9 in the paper:
+
+> Modeling the Role of Lamella Thickness Variations When Fabricating
+> Cross Laminated Timber Panels
+> 
+> By: [John A. Nairn](https://www.cof.orst.edu/cof/wse/faculty/Nairn/) and Lech Muszynski (2026)
+
+In other words, the code is hard-coded to set some variables to match values used in the paper. This python code, however, can be used by others to model a different set of parameters. Most commonly, users would want to set all physcial properties to match the experimental or plant processing conditions. This page explains which parameters can be adjusted for each of the calculations. The calculations are selected by figure number. This page clarifies the physical interpretation of each figure.
+
+## Modeling Parameter Variables
+
+The following lists all parameters used in the python code, although not all parameters are used in all calculation types.
+
+**Physical Properties**
+
+These parameters give mechanical and physical properties of the timber elements and statistical variations in gap spacings.
+
+- `Emean` - mean transverse modulus of the timber elements (in MPa)
+- `Estd` -  modulus standard deviation (in MPa)
+- `H` - linear hardening parameter 0 <=H < 1. Use -1 for linear elastic elements
+- `ey` - yeild strain when using lineaar hardening (in %)
+- `ell` - maximum element thickness
+- `Zmean` - mean gap spacing (in mm)
+- `Zstd` - ap standard deviation (in mm)
+
+**Distibution**
+
+The paper used log-normal distributions for all calculations to facilitate comparison to analytical results for infinite element layers. The code can use either a log-normal distribution in gaps or a normal distribution in timber element thickness. Then using a normal distrbution, means and standard deviation are thickness are calculated internally as listed below.
+
+- `distribution` - use 0 for log normal distibution or 1 for normal
+- `tmean = ell - 2*Zstd` - mean thickness is set to two standard deviations below the maximum thickness
+- `tstd = Zstd` - thickness standard deviation is same as the gap standard deviation
+
+**Modeling and Panel Properties**
+
+These parameters control the type of calculation being done
+
+- `coupled` - 0 for decoupled anlaysis or 1 coupled analysis
+- `nlayers` - number of layers in panel.
+- `elements` - number of discrete elements in each layer
+- `reps` - number of replicates in discrete calculations
+- `pToPlot` - max pressure to plot only used for multilayer panels (in MPa)
+- `npts` - number of points in plot only used for multilayer panels 
+
+**Output Options**
+
+Use 0 for either option to suppress that output or:
+
+- `layerOut` - use 1 to output both area in contact and pressure or use >1 to output just pressure. For multilayer panels, this output is for each layer in the panel.
+- `panelOut` - use 1 to output panel pressure and area fraction vs. pressure (only used for multilayer panels)
+
