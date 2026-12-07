@@ -1,6 +1,6 @@
-# Linear Elastic, Decoupled, Infinite Elements (Figure 2)
+# Decoupled, Infinite Elements (Figure 2)
 
-This calculation using numerical integration of a log-normal distribution function to find pressure and area in contact for a layer with infinite number of linear elastic elements. The plots in the paper were calculated symbolically in Mathematica and method can be seen the `MathModeling.nb` notebook file. To allow calculations with different parameters (without needing Mathematica), the python code reproduces the Mathematica calculations. While Mathematica could generate all results in a single command, the python code gives one result for one set of input parameters.
+This calculation using numerical integration of a log-normal distribution function to find pressure and area in contact for a layer with infinite number of linear elastic elements. It uses the decoupled analysis. The plots in the paper were calculated symbolically in Mathematica and method can be seen the `MathModeling.nb` notebook file. To allow calculations with different parameters (without needing Mathematica), the python code reproduces the Mathematica calculations. While Mathematica could generate all results in a single command, the python code gives one result for one set of input parameters.
 
 ## Model Parameters
 
