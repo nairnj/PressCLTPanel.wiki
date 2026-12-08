@@ -51,3 +51,5 @@ The follow parameters control the output options:
 - `pToPlot` - max pressure to plot only used for `panelOut > 0` (in MPa)
 - `npts` - number of points in plot only used for `panelOut > 0`
 
+Note that `panelOut` was implemented when the option to model multilayer panels was implemented. Although it was intended for multilayer panels, it works for single layer calculations as well. An advantage of using `panelOut` instead of `layerOut` for single layer results is that you can use `pToPlot` to limit the output to a specified maximum pressure and that the area fraction in contact is output as a function of pressure instead of deformation.
+
