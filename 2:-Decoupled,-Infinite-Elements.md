@@ -4,6 +4,6 @@ This calculation does numerical integration of a log-normal distribution functio
 
 ## Parameters and Output
 
-The only parameters that affect this calculation are `Emean`, `Estd`, `Zmean`, `Zstd`, `ell`, and `npts`. All other parameters are ignored regardless of their values.
+The only parameters that affect this calculation are `Emean`, `Zmean`, `Zstd`, `ell`, and `npts`. All other parameters are ignored regardless of their values.
 
 The output is always two plots --- one for pressure as a function of deformation and one for area in contact as a function of pressure. In this model, the area in contact is equal to the cumulative distribution function.
