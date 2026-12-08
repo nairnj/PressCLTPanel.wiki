@@ -1,4 +1,4 @@
-# Linear Hardening, Decoupled, Discrete Elements (Figure 3)
+# Linear Hardening, Decoupled, Discrete Elements (Figure 8)
 
 These calculations simulate pressing a single layer by generating random gap spacings using input statistical parameters. Typically you request multiple replicates to see expected scatter in experimental results. All timber elements are assumed to be nonlinear using a linear hardening law with parameters `H` and `ey`. The calculations use the decoupled analysis.
 
