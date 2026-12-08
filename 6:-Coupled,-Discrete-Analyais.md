@@ -4,6 +4,6 @@ These calculations simulate pressing a single layer by generating both random ga
 
 # Parameters and Output
 
-The parameters that affect this calculation are `Emean`, `Estd`, `Zmean`, `Zstd`, `ell`, `elements`, `reps`, `distribution`, `layerOut`, and `panelOut`. This calculation does not use other parameters, but if deviate from `nlayers=1`, `coupled=1`, and `H=-1`, you will be changing to a different model
+The parameters that affect this calculation are `Emean`, `Estd`, `Zmean`, `Zstd`, `ell`, `elements`, `reps`, and `distribution`. This calculation does not use other parameters, but if you deviate from `nlayers=1`, `coupled=1`, and `H=-1`, you will be changing to a different model
 
-The output is controlled by values for `layerOut` and `panelOut`. Note that in a coupled model, the modified cumulative distribution function ($$\Phi^*$$) differs from the area fraction in contact. Layer results for area therefore includes both $$\Phi^*$$ and area fraction in contact.
+The output is controlled by values for `layerOut` and `panelOut`. Note that in this coupled analysis, the modified cumulative distribution function ($$\Phi^*$$) differs from the area fraction in contact. Layer results for area therefore includes both $$\Phi^*$$ and area fraction in contact.
