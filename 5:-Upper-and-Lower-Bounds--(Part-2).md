@@ -1,4 +1,4 @@
-# Upper and Lower Bounds Using a Coupled Analysis (Figures 4 and 5)
+# Upper and Lower Bounds Using a Coupled Analysis (Figure 5)
 
 Upper and lower bounds in the paper were found using a decoupled, infinite element analysis. The results in the paper were derived in Mathematica. Because it needs numerical integration that need numerical integrations, the calculations are slow. The results are in the `MathModeling.nb` notebook file.
 
