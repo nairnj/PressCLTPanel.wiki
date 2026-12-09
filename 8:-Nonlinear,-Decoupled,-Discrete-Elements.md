@@ -4,6 +4,6 @@ These calculations simulate pressing a single layer by generating random gap spa
 
 # Parameters and Output
 
-The parameters that affect this calculation are `Emean`, `H`, `ey`, `Zmean`, `Zstd`, `ell`, `elements`, `reps`, and `distribution`. This calculation does not use other parameters, but if you deviate from `nlayers=1` and `coupled=0`, you will be changing to a different model
+The parameters that affect this calculation are `Emean`, `H`, `ey`, `Zmean`, `Zstd`, `ell`, `elements`, `reps`, and `distribution`. This calculation does not use other parameters, but if you deviate from `nlayers=1` and `coupled=0`, you will be changing to a different model. The default code only asks for `H`, `ey`, `elements`, and `reps`. The default settings for other parameters can be changed in code or added as options for user input in this model's block.
 
-The output is controlled by values for `layerOut` and `panelOut`.
+The output is controlled by values for `layerOut` and `panelOut`. The default code asks for `layerOut` option.
