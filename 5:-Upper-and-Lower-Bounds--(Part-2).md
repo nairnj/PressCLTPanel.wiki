@@ -6,6 +6,6 @@ The python code can reproduce those calculations or repeat them for any other pa
 
 ## Parameters and Output
 
-The only parameters that affect these calculations are `Emean`, `Estd`, `Zmean`, `Zstd`, `ell`, and `npts`. All other parameters are ignored regardless of their values. The project code asks for all these values (except for `npts`, which is number of points in the pressure plots). Enter values requested for each property to get upper and lower bounds.
+The only parameters that affect these calculations are `Emean`, `Estd`, `Zmean`, `Zstd`, `ell`, and `npts`. All other parameters are ignored regardless of their values. The project code asks for all these values (except for `npts`, which is number of points in the plots). Enter values requested for each property to get upper and lower bounds.
 
 The output is always two plots --- one for lower and upper bound pressure as a function of deformation and one for lower and upper bound area in contact as a function of pressure. To compare to a decoupled modeling (as done in the paper), run modeling style for figure 2 with the same parameters and overlay those results on the bounds from this modeling style. As expected, the decoupled modeling results fall between upper and lower bound results (see figure 5 in the paper).
