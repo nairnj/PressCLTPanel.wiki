@@ -60,8 +60,8 @@ To add new parameters to any calculations stype, do the following:
 - Refer to that style (based on figure number) in this project's Wiki to see which variables can be altered.
 - Find the block of code in `main.py` following the line `if fig == #:` where `#` is the modeling style you want to change
 - Set new variables in the block as desired. To get user-input for variables, you can user
-
-  var = utils.ask_number(prompt, default=None, kind=float):
-
-where
+```
+var = utils.ask_number(prompt, default=None, kind=float):
+```
+where `prompt` is prompt to user, `default` is default value (if use types return with no entry), and `kind` is type of value to be entered.
 
